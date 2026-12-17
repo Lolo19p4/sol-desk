@@ -1,8 +1,30 @@
 {
-  "updated_at": "2026-12-17T06:36:06.544Z",
+  "updated_at": "2026-12-17T13:46:51.902Z",
   "purpose": "Contrôles publics de marchés, sans ordre ni transaction",
   "trading_executed": false,
   "checks": [
+    {
+      "checked_at": "2026-12-17T13:46:51.902Z",
+      "status": "ok",
+      "assets": {
+        "SOL": {
+          "status": "ok",
+          "code": "REGIME_4H_INSUFFISANT",
+          "price": 56.89
+        },
+        "BTC": {
+          "status": "ok",
+          "code": "REGIME_4H_INSUFFISANT",
+          "price": 45506.72
+        },
+        "ETH": {
+          "status": "ok",
+          "code": "REGIME_4H_INSUFFISANT",
+          "price": 1439.46
+        }
+      },
+      "alerts": []
+    },
     {
       "checked_at": "2026-12-17T06:36:06.544Z",
       "status": "ok",
