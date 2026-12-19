@@ -1,8 +1,30 @@
 {
-  "updated_at": "2026-12-19T13:07:58.568Z",
+  "updated_at": "2026-12-19T17:37:54.526Z",
   "purpose": "Contrôles publics de marchés, sans ordre ni transaction",
   "trading_executed": false,
   "checks": [
+    {
+      "checked_at": "2026-12-19T17:37:54.526Z",
+      "status": "ok",
+      "assets": {
+        "SOL": {
+          "status": "ok",
+          "code": "EMA_5M_INSUFFISANTE",
+          "price": 59.32
+        },
+        "BTC": {
+          "status": "ok",
+          "code": "EMA_5M_INSUFFISANTE",
+          "price": 46699.28
+        },
+        "ETH": {
+          "status": "ok",
+          "code": "EMA_5M_INSUFFISANTE",
+          "price": 1539.27
+        }
+      },
+      "alerts": []
+    },
     {
       "checked_at": "2026-12-19T13:07:58.568Z",
       "status": "ok",
@@ -1576,28 +1598,6 @@
           "status": "ok",
           "code": "REGIME_4H_INSUFFISANT",
           "price": 1688.13
-        }
-      },
-      "alerts": []
-    },
-    {
-      "checked_at": "2026-11-21T15:40:38.803Z",
-      "status": "ok",
-      "assets": {
-        "SOL": {
-          "status": "ok",
-          "code": "REGIME_4H_INSUFFISANT",
-          "price": 70.45
-        },
-        "BTC": {
-          "status": "ok",
-          "code": "REGIME_4H_INSUFFISANT",
-          "price": 59863.63
-        },
-        "ETH": {
-          "status": "ok",
-          "code": "REGIME_4H_INSUFFISANT",
-          "price": 1681.66
         }
       },
       "alerts": []
