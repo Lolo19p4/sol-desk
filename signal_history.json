@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-22T18:34:02.028Z",
+  "updated_at": "2026-12-22T23:31:38.441Z",
   "purpose": "Contrôles publics de marchés, sans ordre ni transaction",
   "trading_executed": false,
   "checks": [
+    {
+      "checked_at": "2026-12-22T23:31:38.441Z",
+      "status": "ok",
+      "assets": {
+        "SOL": {
+          "status": "ok",
+          "code": "REGIME_4H_INSUFFISANT",
+          "price": 60.73
+        },
+        "BTC": {
+          "status": "ok",
+          "code": "REGIME_4H_INSUFFISANT",
+          "price": 48156.38
+        },
+        "ETH": {
+          "status": "ok",
+          "code": "CASSURE_CONFIRMED_1H",
+          "price": 1550.5
+        }
+      },
+      "alerts": [
+        "ETH: CASSURE_CONFIRMED_1H"
+      ]
+    },
     {
       "checked_at": "2026-12-22T18:34:02.028Z",
       "status": "ok",
@@ -1580,28 +1604,6 @@
           "status": "ok",
           "code": "REGIME_4H_INSUFFISANT",
           "price": 1705.88
-        }
-      },
-      "alerts": []
-    },
-    {
-      "checked_at": "2026-11-26T12:48:08.013Z",
-      "status": "ok",
-      "assets": {
-        "SOL": {
-          "status": "ok",
-          "code": "REGIME_4H_INSUFFISANT",
-          "price": 70.99
-        },
-        "BTC": {
-          "status": "ok",
-          "code": "REGIME_4H_INSUFFISANT",
-          "price": 60882.31
-        },
-        "ETH": {
-          "status": "ok",
-          "code": "REGIME_4H_INSUFFISANT",
-          "price": 1706.76
         }
       },
       "alerts": []
