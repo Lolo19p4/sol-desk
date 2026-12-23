@@ -1,8 +1,30 @@
 {
-  "updated_at": "2026-12-23T17:49:35.624Z",
+  "updated_at": "2026-12-23T22:24:49.409Z",
   "purpose": "Contrôles publics de marchés, sans ordre ni transaction",
   "trading_executed": false,
   "checks": [
+    {
+      "checked_at": "2026-12-23T22:24:49.409Z",
+      "status": "ok",
+      "assets": {
+        "SOL": {
+          "status": "ok",
+          "code": "EN_ATTENTE",
+          "price": 59.24
+        },
+        "BTC": {
+          "status": "ok",
+          "code": "EN_ATTENTE",
+          "price": 47160.49
+        },
+        "ETH": {
+          "status": "ok",
+          "code": "RSI_HORS_ZONE",
+          "price": 1527.7
+        }
+      },
+      "alerts": []
+    },
     {
       "checked_at": "2026-12-23T17:49:35.624Z",
       "status": "ok",
@@ -1578,28 +1600,6 @@
           "status": "ok",
           "code": "REGIME_4H_INSUFFISANT",
           "price": 1665.96
-        }
-      },
-      "alerts": []
-    },
-    {
-      "checked_at": "2026-11-27T22:28:13.849Z",
-      "status": "ok",
-      "assets": {
-        "SOL": {
-          "status": "ok",
-          "code": "EMA_5M_INSUFFISANTE",
-          "price": 71.47
-        },
-        "BTC": {
-          "status": "ok",
-          "code": "REGIME_4H_INSUFFISANT",
-          "price": 59737.05
-        },
-        "ETH": {
-          "status": "ok",
-          "code": "REGIME_4H_INSUFFISANT",
-          "price": 1658.47
         }
       },
       "alerts": []
