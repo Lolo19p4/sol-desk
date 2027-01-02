@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T02:44:20.494Z",
+  "checked_at": "2027-01-02T09:39:33.974Z",
   "source": "Binance cours spot et bougies closes",
   "trading_executed": false,
   "status": "ok",
@@ -7,38 +7,38 @@
     "SOL": {
       "status": "ok",
       "code": "REGIME_4H_INSUFFISANT",
-      "price": 58.1,
+      "price": 57.52,
       "high24": 61.31,
-      "distance_pct": -5.236,
-      "rsi15": 35.88,
+      "distance_pct": -6.182,
+      "rsi15": 47.1,
       "regime_4h": false,
       "fast_trend_5m": true,
       "confirmed_1h": false,
-      "latest_closed_1h": 1798855199999
+      "latest_closed_1h": 1798880399999
     },
     "BTC": {
       "status": "ok",
       "code": "REGIME_4H_INSUFFISANT",
-      "price": 47303.76,
+      "price": 46972.67,
       "high24": 49657.06,
-      "distance_pct": -4.739,
-      "rsi15": 40.12,
+      "distance_pct": -5.406,
+      "rsi15": 49.37,
       "regime_4h": false,
       "fast_trend_5m": true,
       "confirmed_1h": false,
-      "latest_closed_1h": 1798855199999
+      "latest_closed_1h": 1798880399999
     },
     "ETH": {
       "status": "ok",
       "code": "REGIME_4H_INSUFFISANT",
-      "price": 1546.9,
+      "price": 1524.55,
       "high24": 1629.6,
-      "distance_pct": -5.075,
-      "rsi15": 35.77,
+      "distance_pct": -6.446,
+      "rsi15": 43.4,
       "regime_4h": false,
       "fast_trend_5m": true,
       "confirmed_1h": false,
-      "latest_closed_1h": 1798855199999
+      "latest_closed_1h": 1798880399999
     }
   }
 }
